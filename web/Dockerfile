@@ -1,4 +1,4 @@
-FROM node:22-alpine AS construcao
+FROM node:25-alpine AS construcao
 WORKDIR /codigo
 COPY package.json package-lock.json ./
 RUN npm ci
